@@ -1,0 +1,33 @@
+name: harb
+description: "حرب — لعبة حرب 2D من فوق، مكتوبة بالكامل بـ Dart على CustomPaint."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^1.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+
+  fonts:
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Tajawal-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Tajawal-Black.ttf
+          weight: 900
